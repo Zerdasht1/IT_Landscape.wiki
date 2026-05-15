@@ -84,3 +84,92 @@ Stap 10 — Controle of Docker werkt
 Wanneer Docker Desktop volledig is opgestart, zie ik het hoofdscherm met de Containers‑pagina.
 <img width="1918" height="1079" alt="Schermafbeelding 2026-05-14 210216" src="https://github.com/user-attachments/assets/bfdf480f-9d1e-42cf-bf30-9a5358af9c6a" />
 
+Wat doet docker pull hello-world?
+Technisch uitgelegd:
+docker pull downloadt een image van Docker Hub naar jouw computer.
+
+Wanneer je dit uitvoert:
+docker pull hello-world
+dan haalt Docker de hello-world image op uit de officiële Docker‑bibliotheek.
+
+Die image bevat een klein programma dat één boodschap toont om te testen of Docker werkt.
+
+Welke opties heeft docker pull?
+Enkele belangrijke opties:
+
+docker pull <image>  
+→ downloadt de laatst versie
+
+docker pull ubuntu:22.04
+
+<img width="1013" height="386" alt="Schermafbeelding 2026-05-15 205546" src="https://github.com/user-attachments/assets/f1e9d8d3-5b47-4094-bc66-7c25ecd2aa8f" />
+
+Eenvoudige uitleg van docker ps -a
+docker ps -a toont ALLE containers op je computer.  
+Dus:
+
+containers die nu draaien
+
+containers die gestopt zijn
+
+containers die je vroeger hebt gebruikt
+
+Het laat dingen zien zoals:
+
+* ID van de container
+
+* welke image gebruikt is
+
+* wanneer hij gemaakt is
+
+* status (Running, Exited, …)
+
+* naam van de container
+
+Waarom gebruik je docker ps -a?
+Omdat je hiermee kunt zien:
+
+* welke containers nog op je systeem staan
+
+* welke containers gestopt zijn
+
+* welke containers je kunt verwijderen of opnieuw starten
+
+<img width="1346" height="446" alt="Schermafbeelding 2026-05-15 205635" src="https://github.com/user-attachments/assets/a60a3c1e-417a-4e5b-b269-ab2374fbc9fe" />
+
+Eenvoudige uitleg van docker images
+docker images toont alle Docker‑images die op je computer staan.
+
+Een image is een soort “template” waaruit containers worden gemaakt.
+Het bevat:
+
+* de applicatie
+
+* de configuratie
+
+* de bestanden die nodig zijn om een container te starten
+
+Met docker images zie je:
+
+* IMAGE → de naam van de image
+
+* ID → uniek nummer van de image
+
+* DISK USAGE → hoeveel ruimte de image inneemt op je schijf
+
+* CONTENT SIZE → de originele grootte van de image
+
+* EXTRA → info zoals of de image in gebruik is
+
+Waarom gebruik je docker images?
+Omdat je hiermee kunt zien:
+
+* welke images je hebt gedownload
+
+* hoeveel schijfruimte ze innemen
+
+* welke images je kunt verwijderen
+
+* welke images je kunt gebruiken om containers te starten
+
+<img width="1330" height="293" alt="Schermafbeelding 2026-05-15 205757" src="https://github.com/user-attachments/assets/04667243-f6f6-474b-8748-1f433f2328ff" />
