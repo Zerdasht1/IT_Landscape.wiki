@@ -67,8 +67,7 @@ Stap 8 — Terug naar Docker Desktop
 Na de verificatie word ik automatisch doorgestuurd naar de desktop‑app.
 
 <img width="1919" height="1079" alt="Schermafbeelding 2026-05-14 205759" src="https://github.com/user-attachments/assets/fb3be29a-1e55-47e6-ba07-a5d6f8d371fd" />
-
-5. Eerste keer opstarten
+Eerste keer opstarten
 Stap 9 — WSL‑update uitvoeren (indien nodig)
 Docker Desktop meldde dat mijn WSL‑versie te oud was. Ik heb daarom het commando uitgevoerd:
 
@@ -173,3 +172,13 @@ Omdat je hiermee kunt zien:
 * welke images je kunt gebruiken om containers te starten
 
 <img width="1330" height="293" alt="Schermafbeelding 2026-05-15 205757" src="https://github.com/user-attachments/assets/04667243-f6f6-474b-8748-1f433f2328ff" />
+
+
+Wat is een Dockerfile?
+Een Dockerfile is een gewoon tekstbestand waarin je stap voor stap beschrijft hoe Docker een image moet bouwen. Je zet er in welke basis‑image gebruikt wordt, welke bestanden moeten worden gekopieerd en welke commando’s moeten worden uitgevoerd. Docker leest dit bestand van boven naar beneden en bouwt zo telkens dezelfde omgeving op.
+
+Waarom gebruik je een Dockerfile?
+Het zorgt ervoor dat iedereen exact dezelfde setup krijgt, ongeacht welke computer ze gebruiken. Je vermijdt dus “het werkt bij mij wel”. Alles wat nodig is om de applicatie te draaien staat in één bestand, waardoor je de omgeving makkelijk opnieuw kunt bouwen of delen.
+
+
+
