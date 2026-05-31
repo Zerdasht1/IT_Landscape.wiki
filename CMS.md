@@ -238,6 +238,7 @@ Wanneer alles klaar is, toont Drupal een bevestiging:
 
 ✔️ Drupal installatiehandleiding  
 https://www.drupal.org/docs/getting-started/installing-drupal
+
 ✔️ StackOverflow (Drupal + Docker problemen)  
 https://stackoverflow.com/questions/tagged/drupal?tab=Newest
 
