@@ -237,12 +237,10 @@ Wanneer alles klaar is, toont Drupal een bevestiging:
 [https://docs.docker.com/](https://docs.docker.com/)  
 
 ✔️ Drupal installatiehandleiding  
-`https://www.drupal.org/docs/installing-drupal` [[(drupal.org in Bing)](https://www.bing.com/search?q=%22https%3A%2F%2Fwww.drupal.org%2Fdocs%2Finstalling-drupal%22)](https://www.bing.com/search?q="https%3A%2F%2Fwww.drupal.org%2Fdocs%2Finstalling-drupal")  
-
+`https://www.drupal.org/docs/installing-drupal` 
 ✔️ StackOverflow (Drupal + Docker problemen)  
-`https://stackoverflow.com/questions/tagged/drupal` [[(stackoverflow.com in Bing)](https://www.bing.com/search?q=%22https%3A%2F%2Fstackoverflow.com%2Fquestions%2Ftagged%2Fdrupal%22)](https://www.bing.com/search?q="https%3A%2F%2Fstackoverflow.com%2Fquestions%2Ftagged%2Fdrupal")  
+`https://stackoverflow.com/questions/tagged/drupal` 
 
----
 
 # **Jouw CV‑pagina**
 
