@@ -1,81 +1,75 @@
-CI/CD – Automatisch Docker Images Bouwen & Publiceren
+**CI/CD – Automatisch Docker Images Bouwen & Publiceren**
 
-Wat is CI/CD?
+**Wat is CI/CD?**
 
-CI/CD staat voor Continuous Integration en Continuous Deployment.
-Het is een moderne DevOps‑aanpak waarbij software automatisch wordt gebouwd, getest en gepubliceerd.
+**CI/CD** staat voor *Continuous Integration* en *Continuous Deployment*.  
+Het is een geautomatiseerd proces dat ervoor zorgt dat software automatisch wordt gebouwd, getest en gepubliceerd zodra er nieuwe code wordt gepusht.
 
-Continuous Integration (CI)
-Elke keer dat je code pusht naar GitHub:
+### **Continuous Integration (CI)**  
+Bij elke push naar GitHub:
 
-wordt de code automatisch opgehaald
+- wordt de code automatisch opgehaald  
+- wordt de applicatie gebouwd  
+- worden fouten sneller opgespoord  
 
-wordt de applicatie gebouwd
-
-worden fouten sneller opgespoord
-
-Continuous Deployment (CD)
+### **Continuous Deployment (CD)**  
 Na het bouwen wordt de applicatie automatisch:
 
-verpakt in een Docker image
+- verpakt in een Docker image  
+- gepubliceerd naar een container registry  
+- klaar om te gebruiken of te deployen  
 
-gepubliceerd naar een container registry
 
-klaar om te gebruiken of te deployen
+## **Waarom gebruik ik CI/CD in dit project?**
 
-Waarom gebruik ik CI/CD in dit project?
+- **Automatisatie**: geen manuele Docker builds meer  
+- **Minder fouten**: builds gebeuren altijd op dezelfde manier  
+- **Snellere workflow**: elke push levert een nieuwe versie op  
+- **Professionele aanpak**: dit is hoe moderne DevOps‑teams werken  
 
-CI/CD biedt verschillende voordelen:
 
-Automatisatie: builds gebeuren automatisch
+**Hoe ik mijn CI/CD pipeline heb gebouwd**
 
-Minder fouten: geen manuele stappen die mis kunnen gaan
+## **1. Repository voorbereiden**
 
-Snellere workflow: elke push levert een nieuwe versie op
+Mijn repository bevat de basisbestanden voor mijn Node.js applicatie:
 
-Consistentie: builds gebeuren altijd op dezelfde manier
+- `app.js`  
+- `package.json`  
+- `Dockerfile`  
+- `.github/workflows/docker-publish.yml`
+  
 
-Professionele aanpak: dit is hoe moderne softwareteams werken
+<img width="1919" height="1199" alt="Schermafbeelding 2026-05-31 013933" src="https://github.com/user-attachments/assets/2a94bf28-3ea8-48eb-849b-9dde3d08c959" />
 
-Hoe ik mijn CI/CD pipeline heb gebouwd
-1. Repository voorbereiden
-Ik heb eerst de basisbestanden aangemaakt:
 
-app.js
+ **2. Workflowbestand aanmaken**
 
-package.json
-
-Dockerfile
-
-.github/workflows/docker-publish.yml
-
-📸 Screenshot: overzicht van de repository
-
-2. Workflowbestand aanmaken
 Ik heb een nieuw workflowbestand aangemaakt in:
 
-Code
+
 .github/workflows/docker-publish.yml
-📸 Screenshot: aanmaken van het workflowbestand
+  
 
-In dit bestand komt de volledige CI/CD pipeline.
+<img width="1524" height="873" alt="Schermafbeelding 2026-05-30 235655" src="https://github.com/user-attachments/assets/b6876815-4afb-4988-80b4-dfa10162c3b1" />
 
-3. De workflow configureren
-De workflow doet het volgende:
 
-haalt de code op
+## **3. De workflow configureren**
 
-logt in op GitHub Container Registry
+De workflow zorgt ervoor dat:
 
-bouwt een Docker image
+- de code wordt opgehaald  
+- GitHub Container Registry login gebeurt  
+- een Docker image wordt gebouwd  
+- de image automatisch wordt gepusht  
 
-publiceert de image automatisch
 
-📸 Screenshot: inhoud van de workflow
+<img width="1919" height="1199" alt="Schermafbeelding 2026-05-31 014307" src="https://github.com/user-attachments/assets/867a4db1-3714-4976-a660-bc39dc646e14" />
+
 
 De belangrijkste stappen:
 
-yaml
+```yaml
 - name: Build Docker image
   run: |
     docker build -t ghcr.io/$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')/it_landscape:latest .
@@ -83,46 +77,34 @@ yaml
 - name: Push Docker image
   run: |
     docker push ghcr.io/$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')/it_landscape:latest
+```
+
 Hier wordt de repository owner automatisch omgezet naar lowercase, zodat de Docker image‑naam altijd geldig is.
 
-4. Workflow uitvoeren
+
+## **4. Workflow uitvoeren**
+
 Na het committen van het workflowbestand start GitHub Actions automatisch een nieuwe run.
 
-📸 Screenshot: Actions tab met lopende workflow
 
-5. Succesvolle build
+## **5. Succesvolle build**
+
 De workflow doorloopt alle stappen:
 
-code checkout
+- code checkout  
+- login op registry  
+- Docker build  
+- Docker push  
 
-login op registry
+Wanneer alles correct is uitgevoerd, verschijnt er een **groene checkmark**.
+  
 
-Docker build
+<img width="1421" height="100" alt="Schermafbeelding 2026-05-31 001710" src="https://github.com/user-attachments/assets/254565aa-94f0-4124-97af-a87815323c53" />
 
-Docker push
 
-Wanneer alles correct is uitgevoerd, verschijnt er een groene checkmark.
+## **6. Docker image gepubliceerd**
 
-📸 Screenshot: geslaagde workflow (groene bol)
-
-6. Docker image gepubliceerd
 De Docker image wordt automatisch gepubliceerd naar:
 
-GitHub Packages → Container Registry
+**GitHub Packages → Container Registry**
 
-📸 Screenshot: mijn Docker image in Packages
-
-📘 Conclusie
-In dit hoofdstuk heb ik uitgelegd:
-
-wat CI/CD is
-
-waarom het nuttig is
-
-hoe ik mijn eigen pipeline heb opgezet
-
-hoe mijn workflow automatisch Docker images bouwt en publiceert
-
-hoe GitHub Actions dit proces volledig automatiseert
-
-Mijn CI/CD pipeline werkt nu volledig automatisch en professioneel.
