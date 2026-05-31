@@ -32,7 +32,7 @@ Hier documenteer ik hoe ik Drupal heb opgezet als CMS, inclusief:
 - bouwen van een CV‑pagina  
 - toevoegen van een custom thema  
 
-🔗 **Link:**  
+Link: 
 [https://github.com/Zerdasht1/IT_Landscape/wiki/CMS](https://github.com/Zerdasht1/IT_Landscape/wiki/CMS)
 
 
