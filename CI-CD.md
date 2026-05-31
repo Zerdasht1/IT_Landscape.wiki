@@ -2,7 +2,7 @@ CI/CD – Automatisch Docker Images Bouwen & Publiceren
 
 Wat is CI/CD?
 
-CI/CD staat voor *Continuous Integration* en *Continuous Deployment*.  
+CI/CD staat voor Continuous Integration en *Continuous Deployment.  
 Het is een geautomatiseerd proces dat ervoor zorgt dat software automatisch wordt gebouwd, getest en gepubliceerd zodra er nieuwe code wordt gepusht.
 
 ### Continuous Integration (CI)  
