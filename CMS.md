@@ -237,9 +237,9 @@ Wanneer alles klaar is, toont Drupal een bevestiging:
 [https://docs.docker.com/](https://docs.docker.com/)  
 
 ✔️ Drupal installatiehandleiding  
-`https://www.drupal.org/docs/installing-drupal` 
+https://www.drupal.org/docs/getting-started/installing-drupal
 ✔️ StackOverflow (Drupal + Docker problemen)  
-`https://stackoverflow.com/questions/tagged/drupal` 
+https://stackoverflow.com/questions/tagged/drupal?tab=Newest
 
 
 # **Jouw CV‑pagina**
