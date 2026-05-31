@@ -1,211 +1,219 @@
-Inleiding tot MongoDB
+# inleiding tot mongodb
 
-MongoDB is een moderne, document-georiënteerde NoSQL‑database die gegevens opslaat in flexibele JSON‑achtige documenten (BSON). In tegenstelling tot relationele databases (zoals SQL Server, MySQL of PostgreSQL) werkt MongoDB zonder vaste tabellen en zonder rigide schema’s.
+mongodb is een moderne, document-georiënteerde nosql‑database die gegevens opslaat in flexibele json‑achtige documenten (bson). in tegenstelling tot relationele databases (zoals sql server, mysql of postgresql) werkt mongodb zonder vaste tabellen en zonder rigide schema’s.
 
-Het resultaat: sneller ontwikkelen, makkelijker schalen en flexibeler omgaan met data.
+het resultaat: sneller ontwikkelen, makkelijker schalen en flexibeler omgaan met data.
 
-Waarom MongoDB? (Voordelen van NoSQL)
+## waarom mongodb? (voordelen van nosql)
 
-1. Flexibel datamodel (schema‑loos)
-Je hoeft geen vaste tabellen of kolommen te definiëren.
+### 1. flexibel datamodel (schema‑loos)
+- je hoeft geen vaste tabellen of kolommen te definiëren.  
+- elk document kan andere velden bevatten.  
+- ideaal voor snel veranderende of ongestructureerde data.
 
-Elk document kan andere velden bevatten.
+### 2. hoge schaalbaarheid
+- mongodb is gebouwd voor horizontale schaalbaarheid via sharding.  
+- perfect voor grote datasets en high‑traffic applicaties.
 
-Ideaal voor snel veranderende of ongestructureerde data.
+### 3. snelle ontwikkeling
+- json‑achtige documenten sluiten perfect aan bij moderne web‑ en mobile‑apps.  
+- minder tijd kwijt aan migraties en schema‑aanpassingen.
 
-2. Hoge schaalbaarheid
-MongoDB is gebouwd voor horizontale schaalbaarheid via sharding.
+### 4. hoge performance
+- documenten worden als één geheel opgeslagen → snelle reads.  
+- indexen, aggregaties en geavanceerde queries zijn ingebouwd.
 
-Perfect voor grote datasets en high‑traffic applicaties.
+### 5. cloud‑native
+- mongodb atlas biedt automatische scaling, backups, monitoring en security.
 
-3. Snelle ontwikkeling
-JSON‑achtige documenten sluiten perfect aan bij moderne web‑ en mobile‑apps.
+## praktische toepassingen van mongodb
 
-Minder tijd kwijt aan migraties en schema‑aanpassingen.
+mongodb wordt gebruikt in situaties waar flexibiliteit, snelheid en schaalbaarheid belangrijk zijn. enkele typische use‑cases:
 
-4. Hoge performance
-Documenten worden als één geheel opgeslagen → snelle reads.
+### web‑ en mobiele applicaties
+- userprofielen  
+- productcatalogi  
+- content management systemen  
 
-Indexen, aggregaties en geavanceerde queries zijn ingebouwd.
+### real‑time data & iot
+- sensor data  
+- telemetrie  
+- event logging  
 
-5. Cloud‑native
-MongoDB Atlas biedt automatische scaling, backups, monitoring en security.
+### big data & analytics
+- grote datasets die snel moeten worden opgeslagen en geanalyseerd  
+- aggregation framework voor complexe queries  
 
-Praktische toepassingen van MongoDB
-MongoDB wordt gebruikt in situaties waar flexibiliteit, snelheid en schaalbaarheid belangrijk zijn. Enkele typische use‑cases:
+### e‑commerce
+- producten met variabele eigenschappen  
+- winkelmandjes  
+- orders met nested data  
 
-Web‑ en mobiele applicaties
-Userprofielen
+### gaming
+- player stats  
+- leaderboards  
+- in‑game events  
 
-Productcatalogi
+### social media & messaging
+- posts, comments, likes  
+- chatberichten  
+- activiteitsfeeds  
 
-Content management systemen
+## samenvatting
 
-Real‑time data & IoT
-Sensor data
+mongodb is een flexibele, schaalbare en moderne nosql‑database die ideaal is voor snel veranderende data en high‑performance applicaties.
 
-Telemetrie
+# 1. installatie & opstarten via docker compose
 
-Event logging
-
-Big Data & Analytics
-Grote datasets die snel moeten worden opgeslagen en geanalyseerd
-
-Aggregation Framework voor complexe queries
-
-E‑commerce
-Producten met variabele eigenschappen
-
-Winkelmandjes
-
-Orders met nested data
-
-Gaming
-Player stats
-
-Leaderboards
-
-In‑game events
-
-Social media & messaging
-Posts, comments, likes
-
-Chatberichten
-
-Activiteitsfeeds
-
-Samenvatting
-MongoDB is een flexibele, schaalbare en moderne NoSQL‑database die ideaal is voor snel veranderende data en high‑performance applicaties.
-
-
-1. Installatie & Opstarten via Docker Compose
-docker-compose.yml
-Dit bestand beschrijft de volledige omgeving:
+## docker-compose.yml
+dit bestand beschrijft de volledige omgeving:
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 023607" src="https://github.com/user-attachments/assets/cab783c7-e082-4f62-bf9e-43e86b20dd25" />
 
-Containers starten
-Code
+## containers starten
+
+```
 docker compose up -d
-up = start alle services
+```
 
--d = in de achtergrond (detached mode)
+- up = start alle services  
+- -d = in de achtergrond (detached mode)
 
-Controleren of alles draait
-Code
+## controleren of alles draait
+
+```
 docker compose ps
-Je ziet:
+```
 
-mongodb → Up
+je ziet:
 
-mongo-express → Up
+- mongodb → up  
+- mongo-express → up  
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 033219" src="https://github.com/user-attachments/assets/4c6ab252-956e-4bf9-bc68-868a0cf98676" />
 
+# 2. mongo express gebruiken
 
-2. Mongo Express gebruiken
-Dashboard openen
-Ga naar:
+## dashboard openen
 
-Code
+ga naar:
+
+```
 http://localhost:8081
-Log in met:
+```
 
-Gebruikersnaam: admin
+log in met:
 
-Wachtwoord: admin
+- gebruikersnaam: admin  
+- wachtwoord: admin  
 
 <img width="400" height="319" alt="Schermafbeelding 2026-05-29 003438" src="https://github.com/user-attachments/assets/7ceba8d0-e581-4577-aee3-9bbd51f83d01" />
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 003737" src="https://github.com/user-attachments/assets/b38c08cc-d4fc-4687-b35f-413cd340362d" />
 
-3. Database aanmaken
-Vul een naam in, bv. schooldb
+# 3. database aanmaken
 
-Klik op + Create Database
-
+- vul een naam in, bv. **schooldb**  
+- klik op **+ create database**
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 013349" src="https://github.com/user-attachments/assets/2dd8078c-9150-4577-8bf7-f1cf320d210b" />
 
-4. Collectie aanmaken
-Open de database
+# 4. collectie aanmaken
 
-Vul een naam in, bv. studenten
-
-Klik op Create Collection
+- open de database  
+- vul een naam in, bv. **studenten**  
+- klik op **create collection**
 
 <img width="1914" height="1138" alt="Schermafbeelding 2026-05-29 013548" src="https://github.com/user-attachments/assets/e725a38d-24fe-4eb6-b953-3b9fdcc2499d" />
 
 
-5. Document toevoegen
-Open de collectie
+# 5. document toevoegen
 
-Klik op New Document
+- open de collectie  
+- klik op **new document**  
+- voeg json toe:
 
-Voeg JSON toe:
-
-json
+```
 {
-  "naam": "Ali",
+  "naam": "ali",
   "leeftijd": 20,
   "studentnummer": 12345
 }
-Klik op Save
+```
+
+- klik op save
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 013902" src="https://github.com/user-attachments/assets/b85bfdb5-5192-42aa-ac7d-d96cdc0ed6a5" />
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 013918" src="https://github.com/user-attachments/assets/82340451-4083-400b-b8e9-6b4f385ed9f7" />
 
 
-6. Document bewerken
-Klik op Edit bij het document en pas waarden aan.
+# 6. document bewerken
+
+- klik op **edit** bij het document  
+- pas waarden aan  
 
 <img width="1919" height="1199" alt="Schermafbeelding 2026-05-29 013957" src="https://github.com/user-attachments/assets/cd80aea4-f130-4094-ba67-84630b7792a1" />
 
 
-7. Back-ups maken
-Methode 1 — via mongodump
-Code
+# 7. back-ups maken
+
+## methode 1 — via mongodump
+
+```
 docker exec mongodb mongodump --out /data/backup
-Back-up kopiëren naar je pc:
+```
 
-Code
+back‑up kopiëren naar je pc:
+
+```
 docker cp mongodb:/data/backup ./backup
-Methode 2 — via volume export
-Code
+```
+
+## methode 2 — via volume export
+
+```
 docker run --rm -v mongodb_mongodb_data:/data -v ${PWD}:/backup alpine tar czvf /backup/mongodb_backup.tar.gz /data
-8. Beheer & Schaalbaarheid
-Containers herstarten
-Code
+```
+
+---
+
+# 8. beheer & schaalbaarheid
+
+## containers herstarten
+
+```
 docker compose restart
-Containers stoppen
+```
 
-Code
+## containers stoppen
+
+```
 docker compose down
+```
 
-Volledige herstart
+## volledige herstart
 
-Code
+```
 docker compose down
 docker compose up -d
-Waarom Docker Compose schaalbaar is
-Je kunt eenvoudig extra services toevoegen
+```
 
-Alle configuratie staat in één bestand
+### waarom docker compose schaalbaar is
 
-Je kunt dezelfde setup op elke machine draaien
+- je kunt eenvoudig extra services toevoegen  
+- alle configuratie staat in één bestand  
+- je kunt dezelfde setup op elke machine draaien  
+- containers starten automatisch in de juiste volgorde  
 
-Containers starten automatisch in de juiste volgorde
 
-9. Conclusie
-Met Docker Compose heb ik een volledig werkende MongoDB‑omgeving opgezet met:
+# 9. conclusie
 
-persistente opslag via volumes
+met docker compose heb ik een volledig werkende mongodb‑omgeving opgezet met:
 
-een webinterface (Mongo Express)
+- persistente opslag via volumes  
+- een webinterface (mongo express)  
+- beheerfuncties zoals back‑ups, herstarten en schaalbaarheid  
+- databases, collecties en documenten  
 
-beheerfuncties zoals back-ups, herstarten en schaalbaarheid
-
-databases, collecties en documenten
-
-Deze setup is stabiel, reproduceerbaar en professioneel — ideaal voor ontwikkeling en testen
+deze setup is stabiel, reproduceerbaar en professioneel — ideaal voor ontwikkeling en testen.
